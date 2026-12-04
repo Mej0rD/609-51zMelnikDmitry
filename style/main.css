@@ -117,7 +117,84 @@ font-weight: 400;
   padding: 14px 32px;
 
 }
+.clients {
+text-align: center;
+padding-top: 100px;
+}
+.clients__title {
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 600;
+  color: #4D4D4D;
+  margin: 0;
+}
+.clients__description {
+  font-size: 16px;
+  line-height: 24px;
+  color: #717171;
+  margin: 8px 0 0;
+}
+.clients__logos {
+  max-width: 760px;
+  margin: 32px auto 0;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+.community {
+  text-align: center;
+  padding-top: 100px;
+  padding-bottom: 100px;
 
+}
+.community__cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 32px;
+  gap: 24px;
+}
+
+.community__title {
+  max-width: 543px;
+  margin: 0 auto;
+  font-size: 36px;
+  line-height: 44px;
+  font-weight: 600;
+  color: #4D4D4D;
+}
+.community__description {
+  font-size: 16px;
+  line-height: 24px;
+  color: #717171;
+  margin: 8px 0 0;
+}
+.community__card {
+  padding: 28px;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  box-shadow: 0 0 35px 0 rgb(171 190 209 / 20%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+
+}
+.community__card-title {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: #4D4D4D;
+  margin: 0;
+}
+
+.community__card-description {
+  font-size: 14px;
+  line-height: 20px;
+  color: #717171;
+  margin: 0;
+}
 
 @media (max-width: 992px) {
           .header__nav,
@@ -198,7 +275,33 @@ font-weight: 400;
           inset: 0;
           background-color: rgb(0 0 0 / 30%);
         }
-
+        .clients__title {
+          font-size: 26px;
+          line-height: 36px;
+        }
+        .clients__logos {
+          max-width: 279px;
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          row-gap: 32px;
+          justify-items: center;
+        }
+        .clients {
+          padding-top: 80px;
+        }
+        .community__cards {
+          grid-template-columns: 1fr;
+          gap: 16px;
+        }
+        .community__title {
+          font-size: 28px;
+          line-height: 36px;
+        }
+        .community {
+          padding-top: 80px;
+          
+        }
+        
 
 
 
